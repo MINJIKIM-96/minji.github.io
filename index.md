@@ -157,10 +157,15 @@ Artwork Generated via Reinforcement Learning
 </div>
 
 ### Publications
+- **Reward Inflation: A Healthy Stimulus for Reinforcement Learning** <br/>
+ Ganghun Lee, **Minji Kim**, Minsu Lee, Byoung-Tak Zhang <br/>
+ NeurIPS 2026
+<a class="code" href="https://arxiv.org/abs/2610.02545" target="_blank">[pdf]</a>
 
 - **Climb with SHERPA: Heuristic-Guided Reinforcement Learning via Segmented Experience Relay** <br/>
  **Minji Kim**, Ganghun Lee, Minsu Lee, Byoung-Tak Zhang <br/>
  RA-L 2026
+<a class="code" href="https://ieeexplore.ieee.org/document/11434514" target="_blank">[pdf]</a>
 
 - **Heuristic Action Cycle Reinforcement Learning** <br/>
  **Minji Kim**, Ganghun Lee, Minsu Lee, Byoung-Tak Zhang <br/>
